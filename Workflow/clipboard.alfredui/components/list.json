@@ -31,7 +31,7 @@
     }
   }],
   "data": {
-    "filter": { "type": "basic", "args": "match", "match": "{value:searchField.text}", "matchmode": "wordmatchanyorder" },
+    "filter": { "type": "predicate", "where": "match CONTAINS[cd] {value:searchField.text}", "required": "{value:searchField.text}" },
     "src": []
   },
   "cell": {
